@@ -67,6 +67,6 @@
     "vite": "^8.3.7"
   },
   "dependencies": {
-    "ua-parser-js": "^2.0.10"
+    "ua-parser-js": "^2.0.11"
   }
 }
